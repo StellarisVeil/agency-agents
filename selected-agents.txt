@@ -1,0 +1,34 @@
+# 本机实际会用到的 agent 清单（给 scripts/install.sh --agents-file 用）
+# 一行一个 slug，可继续增删，改完重跑 install.sh 即可
+
+# 工程 / 自己做的东西
+engineering-prompt-engineer
+engineering-multi-agent-systems-architect
+engineering-code-reviewer
+engineering-software-architect
+engineering-minimal-change-engineer
+engineering-data-engineer
+engineering-data-visualization-engineer
+engineering-rag-pipeline-engineer
+
+# 游戏团队：通用 5（Cocos / Godot 都吃）
+game-designer
+economy-designer
+narrative-designer
+level-designer
+technical-artist
+
+# 游戏团队：引擎相关（只对 gameproject01 / Blender 管线有用）
+godot-gameplay-scripter
+godot-shader-developer
+blender-add-on-engineer
+
+# 验收 / 自查
+testing-reality-checker
+testing-evidence-collector
+testing-performance-benchmarker
+
+# 工具与文档
+specialized-mcp-builder
+specialized-document-generator
+agents-orchestrator
